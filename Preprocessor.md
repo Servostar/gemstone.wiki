@@ -1,0 +1,1 @@
+The preprocessor (nickname: tinyPP) is a text based macro processor which is run before the actual compiler. It performs various text processing tasks such function-like macros, definitions, logical structures such as conditionals and loops.
