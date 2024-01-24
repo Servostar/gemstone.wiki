@@ -1,4 +1,3 @@
-# Gemstone
-## Programming language specification
+# Programming language specification
 
 `TODO: write language specification`
