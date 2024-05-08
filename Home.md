@@ -2,13 +2,13 @@
 
 ## Todo
 
-- Merge parser-boxen into parser-devel
-- Merge parser-devel into main
-- Merge concept/ast-design into main
-- Generate AST from parser rules
-- Validate/Simplify AST (Variable Scope, Types, ...)
-- Make error checking rules
-- Generate code from AST
+- [ ] Merge parser-boxen into parser-devel
+- [ ] Merge parser-devel into main
+- [ ] Merge concept/ast-design into main
+- [ ] Generate AST from parser rules
+- [ ] Validate/Simplify AST (Variable Scope, Types, ...)
+- [ ] Make error checking rules
+- [ ] Generate code from AST
 
 This wiki contains information about the language specification, software implementation, build environment and programming examples.
 
