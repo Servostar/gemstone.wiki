@@ -2,7 +2,7 @@
 
 ## Todo
 
-- [ ] Merge parser-boxen into parser-devel
+- [X] Merge parser-boxen into parser-devel
 - [ ] Merge parser-devel into main
 - [ ] Merge concept/ast-design into main
 - [ ] Generate AST from parser rules
